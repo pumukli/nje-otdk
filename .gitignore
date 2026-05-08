@@ -1,0 +1,53 @@
+# ========================
+# Laravel (backend)
+# ========================
+backend/.env
+backend/vendor/
+backend/node_modules/
+backend/storage/logs/*.log
+backend/storage/framework/cache/
+backend/storage/framework/sessions/
+backend/storage/framework/views/
+backend/bootstrap/cache/
+backend/*.sqlite
+backend/public/hot
+backend/public/storage
+backend/.phpunit.result.cache
+
+# ========================
+# React (frontends)
+# ========================
+frontend-admin/node_modules/
+frontend-admin/build/
+frontend-admin/dist/
+frontend-admin/.env
+frontend-admin/.env.local
+frontend-admin/.env.production
+
+frontend-user/node_modules/
+frontend-user/build/
+frontend-user/dist/
+frontend-user/.env
+frontend-user/.env.local
+frontend-user/.env.production
+
+# ========================
+# macOS
+# ========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ========================
+# IDE
+# ========================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ========================
+# Docker
+# ========================
+docker/data/
+*.log

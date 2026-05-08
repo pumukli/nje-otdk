@@ -1,0 +1,833 @@
+﻿id,title,body,labels,milestone,estimate_hours,epic,module,priority,difficulty,platform
+BL-001,BL-001 Repository létrehozása,"**Epic:** EPIC-01
+**Modul:** Projektalap
+**Leírás:** Repository-k létrehozása backendhez, adminhoz és user webalkalmazáshoz vagy monorepo kialakítása.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 1
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","infrastructure,setup,high-priority",EPIC-01,1,EPIC-01,Projektalap,Magas,Kicsi,all
+BL-002,BL-002 Branch stratégia kialakítása,"**Epic:** EPIC-01
+**Modul:** Projektalap
+**Leírás:** main / develop / feature ágak használatának meghatározása.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 1
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","infrastructure,setup",EPIC-01,1,EPIC-01,Projektalap,Közepes,Kicsi,all
+BL-003,BL-003 Környezetek definiálása,"**Epic:** EPIC-01
+**Modul:** Projektalap
+**Leírás:** Fejlesztői, teszt és éles környezet tervezése.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","infrastructure,environment",EPIC-01,2,EPIC-01,Projektalap,Közepes,Kicsi,all
+BL-004,BL-004 Kódszerkezet kialakítása,"**Epic:** EPIC-01
+**Modul:** Projektalap
+**Leírás:** Backend, admin frontend és user frontend mappastruktúrájának kialakítása.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","infrastructure,setup,high-priority",EPIC-01,2,EPIC-01,Projektalap,Magas,Kicsi,all
+BL-005,BL-005 Konfigurációkezelés,"**Epic:** EPIC-01
+**Modul:** Projektalap
+**Leírás:** Környezeti változók és konfigurációs fájlok kialakítása.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","infrastructure,environment,high-priority",EPIC-01,3,EPIC-01,Projektalap,Magas,Kicsi,all
+BL-006,BL-006 Laravel API projekt inicializálása,"**Epic:** EPIC-02
+**Modul:** Backend
+**Leírás:** Laravel alapú backend projekt létrehozása.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,laravel,setup,high-priority",EPIC-02,2,EPIC-02,Backend,Magas,Kicsi,laravel-api
+BL-007,BL-007 API routing kialakítása,"**Epic:** EPIC-02
+**Modul:** Backend
+**Leírás:** REST végpontok szerkezetének kialakítása Laravel routinggal.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,laravel,api,high-priority",EPIC-02,4,EPIC-02,Backend,Magas,Közepes,laravel-api
+BL-008,BL-008 Controller és service struktúra,"**Epic:** EPIC-02
+**Modul:** Backend
+**Leírás:** Kontrollerek, service-ek és resource osztályok kialakítása.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 6
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,laravel,architecture,high-priority",EPIC-02,6,EPIC-02,Backend,Magas,Közepes,laravel-api
+BL-009,BL-009 Egységes API válaszstruktúra,"**Epic:** EPIC-02
+**Modul:** Backend
+**Leírás:** Sikeres és hibás válaszok egységes formátuma.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,api,high-priority",EPIC-02,2,EPIC-02,Backend,Magas,Kicsi,laravel-api
+BL-010,BL-010 Hibakezelés kialakítása,"**Epic:** EPIC-02
+**Modul:** Backend
+**Leírás:** Validációs, jogosultsági és rendszerhibák kezelése.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,error-handling,high-priority",EPIC-02,5,EPIC-02,Backend,Magas,Közepes,laravel-api
+BL-011,BL-011 Middleware réteg kialakítása,"**Epic:** EPIC-02
+**Modul:** Backend
+**Leírás:** Hitelesítéshez és jogosultságokhoz kapcsolódó middleware-ek kialakítása.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,middleware,high-priority",EPIC-02,5,EPIC-02,Backend,Magas,Közepes,laravel-api
+BL-012,BL-012 Adatbázis létrehozása,"**Epic:** EPIC-03
+**Modul:** Adatbázis
+**Leírás:** Fejlesztői adatbázis inicializálása.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 1
+**Platform:** database
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","database,setup,high-priority",EPIC-03,1,EPIC-03,Adatbázis,Magas,Kicsi,database
+BL-013,BL-013 Migrációk elkészítése,"**Epic:** EPIC-03
+**Modul:** Adatbázis
+**Leírás:** roles, users, events, registrations és további táblák migrációinak elkészítése.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** database
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","database,migrations,high-priority",EPIC-03,5,EPIC-03,Adatbázis,Magas,Közepes,database
+BL-014,BL-014 Kapcsolatok és kulcsok beállítása,"**Epic:** EPIC-03
+**Modul:** Adatbázis
+**Leírás:** Elsődleges és idegen kulcsok definiálása.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** database
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","database,relationships,high-priority",EPIC-03,4,EPIC-03,Adatbázis,Magas,Közepes,database
+BL-015,BL-015 Indexek létrehozása,"**Epic:** EPIC-03
+**Modul:** Adatbázis
+**Leírás:** Keresések és listázások gyorsításához.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** database
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","database,performance",EPIC-03,2,EPIC-03,Adatbázis,Közepes,Kicsi,database
+BL-016,BL-016 Seed adatok készítése,"**Epic:** EPIC-03
+**Modul:** Adatbázis
+**Leírás:** Alap szerepkörök, teszt felhasználók, minta események.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** database
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","database,seeding",EPIC-03,2,EPIC-03,Adatbázis,Közepes,Kicsi,database
+BL-017,BL-017 Regisztráció API,"**Epic:** EPIC-04
+**Modul:** Auth
+**Leírás:** Új felhasználó létrehozása API-n keresztül.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,auth,api,high-priority",EPIC-04,4,EPIC-04,Auth,Magas,Közepes,laravel-api
+BL-018,BL-018 Bejelentkezés API,"**Epic:** EPIC-04
+**Modul:** Auth
+**Leírás:** Email + jelszó alapú login.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,auth,api,high-priority",EPIC-04,4,EPIC-04,Auth,Magas,Közepes,laravel-api
+BL-019,BL-019 Token alapú hitelesítés,"**Epic:** EPIC-04
+**Modul:** Auth
+**Leírás:** Sanctum vagy JWT alapú hitelesítés kialakítása.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,auth,security,high-priority",EPIC-04,5,EPIC-04,Auth,Magas,Közepes,laravel-api
+BL-020,BL-020 Kijelentkezés kezelése,"**Epic:** EPIC-04
+**Modul:** Auth
+**Leírás:** Token érvénytelenítése vagy session lezárása.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 1
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,auth",EPIC-04,1,EPIC-04,Auth,Közepes,Kicsi,laravel-api
+BL-021,BL-021 Saját profil lekérése,"**Epic:** EPIC-04
+**Modul:** Auth
+**Leírás:** Bejelentkezett felhasználó adatainak visszaadása.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,auth,profile,high-priority",EPIC-04,2,EPIC-04,Auth,Magas,Kicsi,laravel-api
+BL-022,BL-022 Profil módosítás,"**Epic:** EPIC-04
+**Modul:** Auth
+**Leírás:** Név, telefon, jelszó módosítása.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 3
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,profile",EPIC-04,3,EPIC-04,Auth,Közepes,Közepes,laravel-api
+BL-023,BL-023 Szerepkör alapú hozzáférés,"**Epic:** EPIC-04
+**Modul:** Jogosultság
+**Leírás:** Résztvevő / szervező / admin hozzáféréskezelés.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,authorization,security,high-priority",EPIC-04,4,EPIC-04,Jogosultság,Magas,Közepes,laravel-api
+BL-024,BL-024 Admin szerepkör módosítás,"**Epic:** EPIC-04
+**Modul:** Jogosultság
+**Leírás:** Admin tudjon szerepkört változtatni.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,authorization,admin",EPIC-04,2,EPIC-04,Jogosultság,Közepes,Kicsi,laravel-api
+BL-025,BL-025 Esemény entitás kezelése,"**Epic:** EPIC-05
+**Modul:** Esemény
+**Leírás:** Esemény CRUD logika backend oldalon.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 3
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,event-management,high-priority",EPIC-05,3,EPIC-05,Esemény,Magas,Közepes,laravel-api
+BL-026,BL-026 Esemény létrehozása API,"**Epic:** EPIC-05
+**Modul:** Esemény
+**Leírás:** Új esemény mentése.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,event-management,api,high-priority",EPIC-05,4,EPIC-05,Esemény,Magas,Közepes,laravel-api
+BL-027,BL-027 Eseménylista API,"**Epic:** EPIC-05
+**Modul:** Esemény
+**Leírás:** Események listázása.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,event-management,api,high-priority",EPIC-05,2,EPIC-05,Esemény,Magas,Kicsi,laravel-api
+BL-028,BL-028 Esemény részletező API,"**Epic:** EPIC-05
+**Modul:** Esemény
+**Leírás:** Adott esemény teljes adatainak lekérése.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,event-management,api,high-priority",EPIC-05,2,EPIC-05,Esemény,Magas,Kicsi,laravel-api
+BL-029,BL-029 Esemény módosítása API,"**Epic:** EPIC-05
+**Modul:** Esemény
+**Leírás:** Esemény szerkesztése.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,event-management,api,high-priority",EPIC-05,4,EPIC-05,Esemény,Magas,Közepes,laravel-api
+BL-030,BL-030 Esemény törlése API,"**Epic:** EPIC-05
+**Modul:** Esemény
+**Leírás:** Esemény eltávolítása vagy archiválása.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 3
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,event-management,api",EPIC-05,3,EPIC-05,Esemény,Közepes,Közepes,laravel-api
+BL-031,BL-031 Esemény szűrés és keresés,"**Epic:** EPIC-05
+**Modul:** Esemény
+**Leírás:** Dátum, cím, státusz szerinti lekérdezés.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,event-management,search",EPIC-05,5,EPIC-05,Esemény,Közepes,Közepes,laravel-api
+BL-032,BL-032 Létszámkezelés,"**Epic:** EPIC-05
+**Modul:** Esemény
+**Leírás:** Maximális résztvevőszám figyelése.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 3
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,event-management,capacity,high-priority",EPIC-05,3,EPIC-05,Esemény,Magas,Közepes,laravel-api
+BL-033,BL-033 Regisztrációs határidő figyelése,"**Epic:** EPIC-05
+**Modul:** Esemény
+**Leírás:** Jelentkezhetőség időbeli ellenőrzése.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,event-management,validation,high-priority",EPIC-05,2,EPIC-05,Esemény,Magas,Kicsi,laravel-api
+BL-034,BL-034 Jelentkezés létrehozása API,"**Epic:** EPIC-06
+**Modul:** Jelentkezés
+**Leírás:** Felhasználó jelentkezése eseményre.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,registration,api,high-priority",EPIC-06,4,EPIC-06,Jelentkezés,Magas,Közepes,laravel-api
+BL-035,BL-035 Dupla jelentkezés tiltása,"**Epic:** EPIC-06
+**Modul:** Jelentkezés
+**Leírás:** Ugyanarra az eseményre ne lehessen kétszer jelentkezni.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,registration,validation,high-priority",EPIC-06,2,EPIC-06,Jelentkezés,Magas,Kicsi,laravel-api
+BL-036,BL-036 Saját jelentkezések lekérése,"**Epic:** EPIC-06
+**Modul:** Jelentkezés
+**Leírás:** Bejelentkezett user saját eseményei.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,registration,api,high-priority",EPIC-06,2,EPIC-06,Jelentkezés,Magas,Kicsi,laravel-api
+BL-037,BL-037 Jelentkezés visszavonása,"**Epic:** EPIC-06
+**Modul:** Jelentkezés
+**Leírás:** Lemondás kezelése.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,registration",EPIC-06,2,EPIC-06,Jelentkezés,Közepes,Kicsi,laravel-api
+BL-038,BL-038 Jelentkezési státusz módosítása,"**Epic:** EPIC-06
+**Modul:** Jelentkezés
+**Leírás:** Elfogadás / elutasítás / lemondás.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 3
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,registration,status,high-priority",EPIC-06,3,EPIC-06,Jelentkezés,Magas,Közepes,laravel-api
+BL-039,BL-039 Esemény jelentkezőinek listája,"**Epic:** EPIC-06
+**Modul:** Jelentkezés
+**Leírás:** Szervezői lista lekérése.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,registration,admin,high-priority",EPIC-06,2,EPIC-06,Jelentkezés,Magas,Kicsi,laravel-api
+BL-040,BL-040 Jelentkezési validációk,"**Epic:** EPIC-06
+**Modul:** Jelentkezés
+**Leírás:** Határidő, státusz, létszám ellenőrzése.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,registration,validation,high-priority",EPIC-06,4,EPIC-06,Jelentkezés,Magas,Közepes,laravel-api
+BL-041,BL-041 QR-kód generálás,"**Epic:** EPIC-07
+**Modul:** QR/Jelenlét
+**Leírás:** Jelentkezéshez QR-kód létrehozása.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,qr,high-priority",EPIC-07,4,EPIC-07,QR/Jelenlét,Magas,Közepes,laravel-api
+BL-042,BL-042 QR-kód lekérő API,"**Epic:** EPIC-07
+**Modul:** QR/Jelenlét
+**Leírás:** Jelentkezéshez tartozó QR-kód visszaadása.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,qr,api,high-priority",EPIC-07,2,EPIC-07,QR/Jelenlét,Magas,Kicsi,laravel-api
+BL-043,BL-043 QR-kód ellenőrző API,"**Epic:** EPIC-07
+**Modul:** QR/Jelenlét
+**Leírás:** Beolvasott kód validálása.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,qr,api,high-priority",EPIC-07,4,EPIC-07,QR/Jelenlét,Magas,Közepes,laravel-api
+BL-044,BL-044 QR-kód érvényesség logika,"**Epic:** EPIC-07
+**Modul:** QR/Jelenlét
+**Leírás:** Lejárt vagy hibás kód kiszűrése.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 3
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,qr,validation",EPIC-07,3,EPIC-07,QR/Jelenlét,Közepes,Közepes,laravel-api
+BL-045,BL-045 Jelenlét rögzítés API,"**Epic:** EPIC-07
+**Modul:** QR/Jelenlét
+**Leírás:** Beléptetés vagy megjelenés mentése.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,attendance,api,high-priority",EPIC-07,4,EPIC-07,QR/Jelenlét,Magas,Közepes,laravel-api
+BL-046,BL-046 Jelenléti lista lekérése,"**Epic:** EPIC-07
+**Modul:** QR/Jelenlét
+**Leírás:** Szervező lássa a belépetteket.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,attendance",EPIC-07,2,EPIC-07,QR/Jelenlét,Közepes,Kicsi,laravel-api
+BL-047,BL-047 Helyszín entitás kezelése,"**Epic:** EPIC-08
+**Modul:** Helyszín/Térkép
+**Leírás:** Helyszín CRUD backend oldalon.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,location,high-priority",EPIC-08,2,EPIC-08,Helyszín/Térkép,Magas,Közepes,laravel-api
+BL-048,BL-048 Helyszín létrehozása API,"**Epic:** EPIC-08
+**Modul:** Helyszín/Térkép
+**Leírás:** Cím, épület, terem, koordináták mentése.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,location,api,high-priority",EPIC-08,2,EPIC-08,Helyszín/Térkép,Magas,Kicsi,laravel-api
+BL-049,BL-049 Helyszín lista API,"**Epic:** EPIC-08
+**Modul:** Helyszín/Térkép
+**Leírás:** Helyszínek lekérése.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 1
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,location,api",EPIC-08,1,EPIC-08,Helyszín/Térkép,Közepes,Kicsi,laravel-api
+BL-050,BL-050 Esemény-helyszín kapcsolat kezelése,"**Epic:** EPIC-08
+**Modul:** Helyszín/Térkép
+**Leírás:** Eseményhez helyszín hozzárendelése.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,location,event-management,high-priority",EPIC-08,2,EPIC-08,Helyszín/Térkép,Magas,Kicsi,laravel-api
+BL-051,BL-051 Térképes megjelenítéshez adatstruktúra,"**Epic:** EPIC-08
+**Modul:** Helyszín/Térkép
+**Leírás:** Koordináták kliensoldali használhatósága.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,map",EPIC-08,3,EPIC-08,Helyszín/Térkép,Közepes,Kicsi,laravel-api
+BL-052,BL-052 Szekció entitás backend kezelése,"**Epic:** EPIC-09
+**Modul:** Szekció
+**Leírás:** CRUD logika.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,sections",EPIC-09,2,EPIC-09,Szekció,Közepes,Közepes,laravel-api
+BL-053,BL-053 Szekció létrehozása API,"**Epic:** EPIC-09
+**Modul:** Szekció
+**Leírás:** Eseményhez tartozó szekció mentése.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,sections,api",EPIC-09,2,EPIC-09,Szekció,Közepes,Kicsi,laravel-api
+BL-054,BL-054 Szekció lista API,"**Epic:** EPIC-09
+**Modul:** Szekció
+**Leírás:** Adott esemény szekcióinak lekérése.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 1
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,sections,api",EPIC-09,1,EPIC-09,Szekció,Közepes,Kicsi,laravel-api
+BL-055,BL-055 Szekció módosítása API,"**Epic:** EPIC-09
+**Modul:** Szekció
+**Leírás:** Időpont, helyszín, leírás szerkesztése.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,sections,api",EPIC-09,2,EPIC-09,Szekció,Közepes,Kicsi,laravel-api
+BL-056,BL-056 Szekció törlése API,"**Epic:** EPIC-09
+**Modul:** Szekció
+**Leírás:** Szekció eltávolítása.
+**Prioritás:** Alacsony
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 1
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,sections",EPIC-09,1,EPIC-09,Szekció,Alacsony,Kicsi,laravel-api
+BL-057,BL-057 Információs tartalom entitás,"**Epic:** EPIC-10
+**Modul:** Információ
+**Leírás:** CRUD logika.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 1
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,info",EPIC-10,1,EPIC-10,Információ,Közepes,Kicsi,laravel-api
+BL-058,BL-058 Információ létrehozása API,"**Epic:** EPIC-10
+**Modul:** Információ
+**Leírás:** Eseményhez kapcsolódó tájékoztató mentése.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,info,api",EPIC-10,2,EPIC-10,Információ,Közepes,Kicsi,laravel-api
+BL-059,BL-059 Információk listázása API,"**Epic:** EPIC-10
+**Modul:** Információ
+**Leírás:** Eseményenkénti információk lekérése.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 1
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,info,api",EPIC-10,1,EPIC-10,Információ,Közepes,Kicsi,laravel-api
+BL-060,BL-060 Információ módosítása API,"**Epic:** EPIC-10
+**Modul:** Információ
+**Leírás:** Szerkesztés.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,info,api",EPIC-10,2,EPIC-10,Információ,Közepes,Kicsi,laravel-api
+BL-061,BL-061 Információ törlése API,"**Epic:** EPIC-10
+**Modul:** Információ
+**Leírás:** Eltávolítás.
+**Prioritás:** Alacsony
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 1
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,info",EPIC-10,1,EPIC-10,Információ,Alacsony,Kicsi,laravel-api
+BL-062,BL-062 Kategorizálás,"**Epic:** EPIC-10
+**Modul:** Információ
+**Leírás:** Pl. megközelítés, szállás, program.
+**Prioritás:** Alacsony
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 1
+**Platform:** laravel-api
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","backend,info",EPIC-10,1,EPIC-10,Információ,Alacsony,Kicsi,laravel-api
+BL-063,BL-063 React admin projekt inicializálása,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Alap webes admin felület létrehozása.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,setup,high-priority",EPIC-11,2,EPIC-11,React admin,Magas,Kicsi,react-admin
+BL-064,BL-064 Routing kialakítása,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Oldalak közti navigáció.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,routing,high-priority",EPIC-11,2,EPIC-11,React admin,Magas,Kicsi,react-admin
+BL-065,BL-065 Login oldal,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Admin bejelentkezési képernyő.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,auth,ui,high-priority",EPIC-11,3,EPIC-11,React admin,Magas,Kicsi,react-admin
+BL-066,BL-066 Dashboard oldal,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Összefoglaló statisztikák és gyorsműveletek.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 6
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,dashboard",EPIC-11,6,EPIC-11,React admin,Közepes,Közepes,react-admin
+BL-067,BL-067 Eseménylista oldal,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Események táblázatos megjelenítése.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,event-management,ui,high-priority",EPIC-11,5,EPIC-11,React admin,Magas,Közepes,react-admin
+BL-068,BL-068 Esemény létrehozó / szerkesztő űrlap,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Esemény CRUD felület.
+**Prioritás:** Magas
+**Nehézség:** Nagy
+**Becsült idő (óra):** 12
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,event-management,form,high-priority",EPIC-11,12,EPIC-11,React admin,Magas,Nagy,react-admin
+BL-069,BL-069 Jelentkezések kezelő oldal,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Jelentkezők listája és státusz módosítás.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 6
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,registration,ui,high-priority",EPIC-11,6,EPIC-11,React admin,Magas,Közepes,react-admin
+BL-070,BL-070 QR ellenőrző oldal,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** QR-kód validálás és jelenlét rögzítés.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 6
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,qr,attendance,high-priority",EPIC-11,6,EPIC-11,React admin,Magas,Közepes,react-admin
+BL-071,BL-071 Helyszínkezelő oldal,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Helyszínek felvétele és módosítása.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,location",EPIC-11,5,EPIC-11,React admin,Közepes,Közepes,react-admin
+BL-072,BL-072 Szekciókezelő oldal,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Szekciók listázása és szerkesztése.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,sections",EPIC-11,5,EPIC-11,React admin,Közepes,Közepes,react-admin
+BL-073,BL-073 Információs tartalom kezelő oldal,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Eseményhez tartozó tájékoztatók kezelése.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,info",EPIC-11,4,EPIC-11,React admin,Közepes,Közepes,react-admin
+BL-074,BL-074 Felhasználókezelő oldal,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Admin felhasználólista és szerepkör kezelés.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,users,admin",EPIC-11,5,EPIC-11,React admin,Közepes,Közepes,react-admin
+BL-075,BL-075 Jogosultság alapú menümegjelenítés,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Szerepkör szerint látható menük.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,authorization,high-priority",EPIC-11,2,EPIC-11,React admin,Magas,Kicsi,react-admin
+BL-076,BL-076 Form validációk,"**Epic:** EPIC-11
+**Modul:** React admin
+**Leírás:** Kötelező mezők és hibajelzések.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** react-admin
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-admin,forms,validation,high-priority",EPIC-11,3,EPIC-11,React admin,Magas,Kicsi,react-admin
+BL-077,BL-077 React user app projekt inicializálása,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Felhasználói webalkalmazás alap létrehozása.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 2
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,setup,high-priority",EPIC-12,2,EPIC-12,React user app,Magas,Kicsi,react-user-app
+BL-078,BL-078 Routing és navigáció kialakítása,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Fő képernyők közti navigáció, mobilbarát menü.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,routing,navigation,high-priority",EPIC-12,3,EPIC-12,React user app,Magas,Kicsi,react-user-app
+BL-079,BL-079 Bejelentkezési oldal,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Login UI és API kapcsolat.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,auth,ui,high-priority",EPIC-12,4,EPIC-12,React user app,Magas,Közepes,react-user-app
+BL-080,BL-080 Regisztrációs oldal,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Új felhasználó létrehozása.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,auth,ui,high-priority",EPIC-12,4,EPIC-12,React user app,Magas,Közepes,react-user-app
+BL-081,BL-081 Kezdőoldal,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Kiemelt események és gyorselérés.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,ui,home",EPIC-12,5,EPIC-12,React user app,Közepes,Közepes,react-user-app
+BL-082,BL-082 Eseménylista oldal,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Események listázása és keresése.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 6
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,event-management,ui,high-priority",EPIC-12,6,EPIC-12,React user app,Magas,Közepes,react-user-app
+BL-083,BL-083 Esemény részletező oldal,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Esemény adatok és jelentkezés gomb.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 6
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,event-management,ui,high-priority",EPIC-12,6,EPIC-12,React user app,Magas,Közepes,react-user-app
+BL-084,BL-084 Jelentkezés funkció,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Eseményre jelentkezés API-val.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,registration,high-priority",EPIC-12,4,EPIC-12,React user app,Magas,Közepes,react-user-app
+BL-085,BL-085 Saját jelentkezések oldal,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Felhasználó eseményeinek listája.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,registration,ui,high-priority",EPIC-12,5,EPIC-12,React user app,Magas,Közepes,react-user-app
+BL-086,BL-086 QR-kód oldal,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Saját QR-kód megjelenítése.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,qr,ui,high-priority",EPIC-12,3,EPIC-12,React user app,Magas,Kicsi,react-user-app
+BL-087,BL-087 Térkép oldal,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Helyszín megjelenítése mobilon és desktopon.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 6
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,map",EPIC-12,6,EPIC-12,React user app,Közepes,Közepes,react-user-app
+BL-088,BL-088 Szekciók oldal,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Esemény szekcióinak megjelenítése.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,sections",EPIC-12,3,EPIC-12,React user app,Közepes,Kicsi,react-user-app
+BL-089,BL-089 Információs oldal,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Hasznos információk megjelenítése.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,info",EPIC-12,3,EPIC-12,React user app,Közepes,Kicsi,react-user-app
+BL-090,BL-090 Profil oldal,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Saját adatok megtekintése és módosítása.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,profile",EPIC-12,4,EPIC-12,React user app,Közepes,Közepes,react-user-app
+BL-091,BL-091 Reszponzív töréspontok kidolgozása,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Mobilra optimalizált nézetek és töréspontok kialakítása.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,responsive,high-priority",EPIC-12,5,EPIC-12,React user app,Magas,Közepes,react-user-app
+BL-092,BL-092 Hiba- és loading állapotok,"**Epic:** EPIC-12
+**Modul:** React user app
+**Leírás:** Betöltésjelzők és hibaüzenetek.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** react-user-app
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","react-user,ui,high-priority",EPIC-12,3,EPIC-12,React user app,Magas,Kicsi,react-user-app
+BL-093,BL-093 Backend egységtesztek,"**Epic:** EPIC-13
+**Modul:** Tesztelés
+**Leírás:** Auth, esemény és jelentkezés logika tesztelése.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 6
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","testing,backend",EPIC-13,6,EPIC-13,Tesztelés,Közepes,Közepes,all
+BL-094,BL-094 API végpont tesztelés,"**Epic:** EPIC-13
+**Modul:** Tesztelés
+**Leírás:** Sikeres és hibás hívások ellenőrzése.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 6
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","testing,api,high-priority",EPIC-13,6,EPIC-13,Tesztelés,Magas,Közepes,all
+BL-095,BL-095 React admin tesztelése,"**Epic:** EPIC-13
+**Modul:** Tesztelés
+**Leírás:** Fő oldalak és űrlapok ellenőrzése.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","testing,react-admin",EPIC-13,5,EPIC-13,Tesztelés,Közepes,Közepes,all
+BL-096,BL-096 React user app tesztelése,"**Epic:** EPIC-13
+**Modul:** Tesztelés
+**Leírás:** Alap UI folyamatok és reszponzív viselkedés ellenőrzése.
+**Prioritás:** Közepes
+**Nehézség:** Közepes
+**Becsült idő (óra):** 5
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","testing,react-user",EPIC-13,5,EPIC-13,Tesztelés,Közepes,Közepes,all
+BL-097,BL-097 Jogosultsági tesztek,"**Epic:** EPIC-13
+**Modul:** Tesztelés
+**Leírás:** Normál user ne érjen el admin funkciót.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","testing,authorization,high-priority",EPIC-13,3,EPIC-13,Tesztelés,Magas,Kicsi,all
+BL-098,BL-098 QR folyamat tesztelése,"**Epic:** EPIC-13
+**Modul:** Tesztelés
+**Leírás:** Generálás, megjelenítés és ellenőrzés.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","testing,qr,high-priority",EPIC-13,4,EPIC-13,Tesztelés,Magas,Közepes,all
+BL-099,BL-099 Hibajavítási kör,"**Epic:** EPIC-13
+**Modul:** Tesztelés
+**Leírás:** Tesztek során talált hibák javítása.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 10
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","bugfix,high-priority",EPIC-13,10,EPIC-13,Tesztelés,Magas,Közepes,all
+BL-100,BL-100 Telepítési leírás,"**Epic:** EPIC-14
+**Modul:** Dokumentáció
+**Leírás:** Fejlesztői és futtatási környezet leírása.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","documentation,setup",EPIC-14,3,EPIC-14,Dokumentáció,Közepes,Kicsi,all
+BL-101,BL-101 API dokumentáció,"**Epic:** EPIC-14
+**Modul:** Dokumentáció
+**Leírás:** Végpontok és paraméterek összefoglalása.
+**Prioritás:** Magas
+**Nehézség:** Közepes
+**Becsült idő (óra):** 4
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","documentation,api,high-priority",EPIC-14,4,EPIC-14,Dokumentáció,Magas,Közepes,all
+BL-102,BL-102 Adatbázis dokumentáció,"**Epic:** EPIC-14
+**Modul:** Dokumentáció
+**Leírás:** Táblák és kapcsolatok leírása.
+**Prioritás:** Magas
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","documentation,database,high-priority",EPIC-14,3,EPIC-14,Dokumentáció,Magas,Kicsi,all
+BL-103,BL-103 Felhasználói leírás,"**Epic:** EPIC-14
+**Modul:** Dokumentáció
+**Leírás:** Admin felület és user webalkalmazás rövid használati útmutatója.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","documentation,user-guide",EPIC-14,3,EPIC-14,Dokumentáció,Közepes,Kicsi,all
+BL-104,BL-104 Prezentációs anyag,"**Epic:** EPIC-14
+**Modul:** Dokumentáció
+**Leírás:** Bemutató diaanyag és képernyőképek.
+**Prioritás:** Közepes
+**Nehézség:** Kicsi
+**Becsült idő (óra):** 3
+**Platform:** all
+**Elfogadási feltétel:** A feladat implementálva, ellenőrizhetően működik és illeszkedik az áttervezett Laravel + React + React architektúrához.","documentation,presentation",EPIC-14,3,EPIC-14,Dokumentáció,Közepes,Kicsi,all
